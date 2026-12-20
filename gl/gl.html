@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=Edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Информационное окно ✓ `Инфо-Подсказки`</title>
+  <title>Информационное окно ✓ «Инфо-Подсказки»</title>
   <link href="https://fonts.googleapis.com/css?family=Material+Icons|Comfortaa|Istok+Web:400,700&amp;subset=cyrillic" rel="stylesheet">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
   
@@ -28,6 +28,7 @@
   <header><nav></nav></header>
   <main>
     <!-- ••• Презентация НАЧАЛО: ••• -->
+    
     <link href="/db/publ/infOknoMenu/1-0-0/m.css" rel="stylesheet">
     <script src="/db/publ/infOknoMenu/1-0-0/m.js" defer></script>
 
@@ -37,6 +38,7 @@
       (Уведомления: 'Ошибка/Хорошо', Сообщения)
     </div></div>
     
+    <!-- Пример -->
     <fieldset class="all-c1 Oinf-BR">
       <legend>Пример</legend>
       
@@ -167,8 +169,8 @@
     <pre id="zCod" class="ram-n0 all-c5" data-ram-zag="HTML"><div><div></div><code class="v-BG0">
     &lt;!-- Добавить в &lt;head>..&lt;/head>: -->
     &lt;script src="https://code.jquery.com/jquery-3.7.1.min.js" defer>&lt;/script><!-- Библиотека jQuery -->
-    &lt;link href="https://zam.usite.pro/db/publ/infOknoMenu/1-0-0/m.css" rel="stylesheet"><!-- Вид `Инфо-Подсказки` -->
-    &lt;script src="https://zam.usite.pro/db/publ/infOknoMenu/1-0-0/m.js" defer>&lt;/script><!-- Мозг `Инфо-Подсказки` -->
+    &lt;link href="https://zam.usite.pro/db/publ/infOknoMenu/1-0-0/m.css" rel="stylesheet"><!-- Вид «Инфо-Подсказки» -->
+    &lt;script src="https://zam.usite.pro/db/publ/infOknoMenu/1-0-0/m.js" defer>&lt;/script><!-- Мозг «Инфо-Подсказки» -->
     </code></div></pre>
 
     <b style="color:red">►</b> Исходники(css, js): <a href="https://github.com/zzamytikk/okno_inf_menu/tree/main/infOknoMenu/1-0-0" target="_blank">github</a> <i style="opacity:.4">(m. - Сокращённый вариант, ok. - Подробный)</i>
@@ -176,42 +178,42 @@
     <h4 class="hr-n1 hr-L" style="--hr-lin: var(--Ct)"><b>Примеры вывода смс:</b></h4>
     <pre id="zCod" class="ram-n0 all-c5" data-ram-zag="javascript"><div><div></div><code class="v-BG0">
     &lt;script>
-    &nbsp; Oinf.$({//✗ Покажем сообщение `Ошибка`:
+    &nbsp; Oinf.$({//✗ Покажем сообщение «Ошибка»:
     &nbsp; &nbsp; id: 'err',
     &nbsp; &nbsp; x: 0,
-    &nbsp; &nbsp; t: 'Ошибка! не удалось сохранить ваше <i>сообщение</i>'
+    &nbsp; &nbsp; t: 'Ошибка! не удалось сохранить ваше &lt;i>сообщение&lt;/i>'
     &nbsp; });
     
-    &nbsp; Oinf.$({//✗ Покажем сообщение `Ошибка` с изменением таймера до автозакрытия:
+    &nbsp; Oinf.$({//✗ Покажем сообщение «Ошибка» с изменением таймера до автозакрытия:
     &nbsp; &nbsp; id: 'err',
     &nbsp; &nbsp; x: 0,
     &nbsp; &nbsp; xS: 30,//Изменим таймер автозакрытия на 30сек (По умолчанию 15сек)
-    &nbsp; &nbsp; t: 'Ошибка! не удалось сохранить ваше <i>сообщение</i>'
+    &nbsp; &nbsp; t: 'Ошибка! не удалось сохранить ваше &lt;i>сообщение&lt;/i>'
     &nbsp; });
     
-    &nbsp; Oinf.$({//✓ Покажем сообщение `Хорошо`:
+    &nbsp; Oinf.$({//✓ Покажем сообщение «Хорошо»:
     &nbsp; &nbsp; id: 'ok',
     &nbsp; &nbsp; x: 1,
     &nbsp; &nbsp; t: 'Материал был добавлен.'
     &nbsp; });
     
-    &nbsp; Oinf.$({//✉ Покажем `Сообщение`:
+    &nbsp; Oinf.$({//✉ Покажем «Сообщение»:
     &nbsp; &nbsp; id: 'sms',
     &nbsp; &nbsp; x: 2,
     &nbsp; &nbsp; t: 'Вам пришло сообщение!'
     &nbsp; });
     
-    &nbsp; Oinf.$({//★ Покажем сообщение `Оповещение`:
+    &nbsp; Oinf.$({//★ Покажем сообщение «Оповещение»:
     &nbsp; &nbsp; id: 'opp',
     &nbsp; &nbsp; x: 3,
     &nbsp; &nbsp; t: 'Материал уже был добавлен.'
     &nbsp; });
     
-    &nbsp; Oinf.$({//Покажем сообщение `Загрузка`:
+    &nbsp; Oinf.$({//Покажем сообщение «Загрузка»:
     &nbsp; &nbsp; id: 'load',
-    &nbsp; &nbsp; t: 'Загрузка раздела <b>Новости</b>'
+    &nbsp; &nbsp; t: 'Загрузка раздела &lt;b>Новости&lt;/b>'
     &nbsp; });
-    &nbsp; <!-- Закроем сообщение `Загрузка`: -->
+    &nbsp; <!-- Закроем сообщение «Загрузка»: -->
     &nbsp; Oinf.$('load');
     &lt;/script>
     </code></div></pre>
@@ -220,7 +222,7 @@
     <pre id="zCod" class="ram-n0 all-c5" data-ram-zag="javascript"><div><div></div><code class="v-BG0">
     <!-- Подробный пример вывода сообщений: -->
     &lt;script>
-    &nbsp; Oinf.$({//★ Информационное окно ✓ `Инфо-Подсказки`
+    &nbsp; Oinf.$({//★ Информационное окно ✓ «Инфо-Подсказки»
     &nbsp; &nbsp; id: {string}, &nbsp; //* id сообщения
     &nbsp; &nbsp; &nbsp; id: 'novost', //• id Для удаления сообщений || Замена на новое
   
@@ -248,6 +250,7 @@
     &nbsp; });
     &lt;/script>
     </code></div></pre>
+    
     <!-- ••• Презентация КОНЕЦ ••• -->
   </main>
 
